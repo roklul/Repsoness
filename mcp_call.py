@@ -48,5 +48,5 @@ response = client.responses.create(
     input=question,
 )
 
-print(response.output_text)
-#print(response.model_dump_json(indent=2))
+#print(response.output_text)
+print(response.model_dump_json(indent=2))
